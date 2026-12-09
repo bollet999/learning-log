@@ -1,4 +1,3 @@
-name="小明"
-age=18
-print(f"我叫{name},今年{age}岁")
-print (int("3"));
+birth=input("请输入出生年份")
+age=2026-int(birth)
+print("你的年龄是",age)
